@@ -14,15 +14,15 @@ x install qdrant
 
 ## Code insight
 
-Total: **979,242** lines of code across **2481** files in the top 5 languages.
+Total: **1,005,688** lines of code across **2565** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 472,568 | 19,285 | 62,645 | 2118 |
-| Json | 447,104 | 0 | 0 | 61 |
-| Python | 46,225 | 4,062 | 8,636 | 255 |
-| Protobuf | 2,884 | 1,542 | 530 | 18 |
-| Yaml | 2,837 | 546 | 224 | 29 |
+| Rust | 497,537 | 20,107 | 65,232 | 2193 |
+| Json | 447,265 | 0 | 0 | 61 |
+| Python | 47,203 | 4,175 | 8,884 | 262 |
+| Protobuf | 3,195 | 1,716 | 590 | 20 |
+| Yaml | 2,836 | 600 | 225 | 29 |
 
 ## Source
 
@@ -32,41 +32,41 @@ Total: **979,242** lines of code across **2481** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.20.2` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Latest**: `v1.20.3` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 35,775 · **Forks**: 2,861 · **Open issues**: 2,196 · **Contributors**: 225
+- **Stars**: 35,818 · **Forks**: 2,861 · **Open issues**: 2,198 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 7440 · **Open PRs**: 373 · **Closed issues**: 1673 · **Open issues**: 523 · **Commits**: 7425
+- **Releases**: 122 · **Merged PRs**: 7471 · **Open PRs**: 371 · **Closed issues**: 1689 · **Open issues**: 509 · **Commits**: 7557
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 208 | 115 | 24 | 64 | 83 |
-| last60d | 2026-10-01 | 4 | 437 | 184 | 50 | 89 | 275 |
-| 90d | 2026-09-01 | 5 | 679 | 237 | 89 | 126 | 517 |
-| last180d | 2026-06-03 | 8 | 1401 | 300 | 193 | 175 | 1219 |
-| 360d | 2025-12-05 | 13 | 2509 | 340 | 316 | 203 | 2328 |
-| last720d | 2024-12-10 | 32 | 3950 | 367 | 549 | 300 | 3772 |
+| 30d | 2026-11-01 | 3 | 233 | 113 | 30 | 59 | 215 |
+| last60d | 2026-10-02 | 5 | 457 | 177 | 59 | 80 | 407 |
+| 90d | 2026-09-02 | 6 | 696 | 234 | 100 | 117 | 649 |
+| last180d | 2026-06-04 | 9 | 1414 | 298 | 204 | 166 | 1351 |
+| 360d | 2025-12-06 | 14 | 2538 | 338 | 328 | 193 | 2460 |
+| last720d | 2024-12-11 | 33 | 3981 | 365 | 562 | 289 | 3904 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [qdrant-aarch64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-aarch64-apple-darwin.tar.gz) | 28.5 MiB | `native/darwin/arm64` |
-| [qdrant-aarch64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-aarch64-unknown-linux-musl.tar.gz) | 30.8 MiB | `native/linux/arm64/musl` |
-| [qdrant-x86_64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-apple-darwin.tar.gz) | 32.0 MiB | `native/darwin/x64` |
-| [qdrant-x86_64-pc-windows-msvc.zip](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-pc-windows-msvc.zip) | 31.0 MiB | `native/win/x64` |
-| [qdrant-x86_64-unknown-linux-gnu.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-unknown-linux-gnu.tar.gz) | 33.8 MiB | `native/linux/x64/glibc` |
-| [qdrant-x86_64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-unknown-linux-musl.tar.gz) | 33.9 MiB | `native/linux/x64/musl` |
-| [qdrant-x86_64.AppImage](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64.AppImage) | 35.8 MiB | `other` |
-| [qdrant_1.20.2-1_amd64.deb](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant_1.20.2-1_amd64.deb) | 24.9 MiB | `runtime/deb/amd64` |
+| [qdrant-aarch64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-aarch64-apple-darwin.tar.gz) | 28.5 MiB | `native/darwin/arm64` |
+| [qdrant-aarch64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-aarch64-unknown-linux-musl.tar.gz) | 30.8 MiB | `native/linux/arm64/musl` |
+| [qdrant-x86_64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-apple-darwin.tar.gz) | 32.0 MiB | `native/darwin/x64` |
+| [qdrant-x86_64-pc-windows-msvc.zip](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-pc-windows-msvc.zip) | 31.0 MiB | `native/win/x64` |
+| [qdrant-x86_64-unknown-linux-gnu.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-unknown-linux-gnu.tar.gz) | 33.8 MiB | `native/linux/x64/glibc` |
+| [qdrant-x86_64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-unknown-linux-musl.tar.gz) | 33.9 MiB | `native/linux/x64/musl` |
+| [qdrant-x86_64.AppImage](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64.AppImage) | 35.8 MiB | `other` |
+| [qdrant_1.20.3-1_amd64.deb](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant_1.20.3-1_amd64.deb) | 24.9 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for qdrant lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:26:34Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:15:25Z._

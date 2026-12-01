@@ -14,15 +14,15 @@ x install qdrant
 
 ## 代码洞察
 
-合计: **979,242** 行代码（覆盖前 5 种语言、共 **2481** 个文件）。
+合计: **1,005,688** 行代码（覆盖前 5 种语言、共 **2565** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 472,568 | 19,285 | 62,645 | 2118 |
-| Json | 447,104 | 0 | 0 | 61 |
-| Python | 46,225 | 4,062 | 8,636 | 255 |
-| Protobuf | 2,884 | 1,542 | 530 | 18 |
-| Yaml | 2,837 | 546 | 224 | 29 |
+| Rust | 497,537 | 20,107 | 65,232 | 2193 |
+| Json | 447,265 | 0 | 0 | 61 |
+| Python | 47,203 | 4,175 | 8,884 | 262 |
+| Protobuf | 3,195 | 1,716 | 590 | 20 |
+| Yaml | 2,836 | 600 | 225 | 29 |
 
 ## 源代码
 
@@ -32,41 +32,41 @@ x install qdrant
 
 ## 发布
 
-- **最新版本**: `v1.20.2` (2026-11-16)
-- **最近提交**: 2026-11-16
+- **最新版本**: `v1.20.3` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 35,775 · **Fork**: 2,861 · **开放 issue**: 2,196 · **贡献者**: 225
+- **Star**: 35,818 · **Fork**: 2,861 · **开放 issue**: 2,198 · **贡献者**: 233
 
 ## 累计统计
 
-- **发布数**: 121 · **已合并 PR**: 7440 · **开放 PR**: 373 · **已关闭 issue**: 1673 · **开放 issue**: 523 · **提交数**: 7425
+- **发布数**: 122 · **已合并 PR**: 7471 · **开放 PR**: 371 · **已关闭 issue**: 1689 · **开放 issue**: 509 · **提交数**: 7557
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 208 | 115 | 24 | 64 | 83 |
-| last60d | 2026-10-01 | 4 | 437 | 184 | 50 | 89 | 275 |
-| 90d | 2026-09-01 | 5 | 679 | 237 | 89 | 126 | 517 |
-| last180d | 2026-06-03 | 8 | 1401 | 300 | 193 | 175 | 1219 |
-| 360d | 2025-12-05 | 13 | 2509 | 340 | 316 | 203 | 2328 |
-| last720d | 2024-12-10 | 32 | 3950 | 367 | 549 | 300 | 3772 |
+| 30d | 2026-11-01 | 3 | 233 | 113 | 30 | 59 | 215 |
+| last60d | 2026-10-02 | 5 | 457 | 177 | 59 | 80 | 407 |
+| 90d | 2026-09-02 | 6 | 696 | 234 | 100 | 117 | 649 |
+| last180d | 2026-06-04 | 9 | 1414 | 298 | 204 | 166 | 1351 |
+| 360d | 2025-12-06 | 14 | 2538 | 338 | 328 | 193 | 2460 |
+| last720d | 2024-12-11 | 33 | 3981 | 365 | 562 | 289 | 3904 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [qdrant-aarch64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-aarch64-apple-darwin.tar.gz) | 28.5 MiB | `native/darwin/arm64` |
-| [qdrant-aarch64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-aarch64-unknown-linux-musl.tar.gz) | 30.8 MiB | `native/linux/arm64/musl` |
-| [qdrant-x86_64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-apple-darwin.tar.gz) | 32.0 MiB | `native/darwin/x64` |
-| [qdrant-x86_64-pc-windows-msvc.zip](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-pc-windows-msvc.zip) | 31.0 MiB | `native/win/x64` |
-| [qdrant-x86_64-unknown-linux-gnu.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-unknown-linux-gnu.tar.gz) | 33.8 MiB | `native/linux/x64/glibc` |
-| [qdrant-x86_64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64-unknown-linux-musl.tar.gz) | 33.9 MiB | `native/linux/x64/musl` |
-| [qdrant-x86_64.AppImage](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant-x86_64.AppImage) | 35.8 MiB | `other` |
-| [qdrant_1.20.2-1_amd64.deb](https://github.com/qdrant/qdrant/releases/download/v1.20.2/qdrant_1.20.2-1_amd64.deb) | 24.9 MiB | `runtime/deb/amd64` |
+| [qdrant-aarch64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-aarch64-apple-darwin.tar.gz) | 28.5 MiB | `native/darwin/arm64` |
+| [qdrant-aarch64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-aarch64-unknown-linux-musl.tar.gz) | 30.8 MiB | `native/linux/arm64/musl` |
+| [qdrant-x86_64-apple-darwin.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-apple-darwin.tar.gz) | 32.0 MiB | `native/darwin/x64` |
+| [qdrant-x86_64-pc-windows-msvc.zip](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-pc-windows-msvc.zip) | 31.0 MiB | `native/win/x64` |
+| [qdrant-x86_64-unknown-linux-gnu.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-unknown-linux-gnu.tar.gz) | 33.8 MiB | `native/linux/x64/glibc` |
+| [qdrant-x86_64-unknown-linux-musl.tar.gz](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-unknown-linux-musl.tar.gz) | 33.9 MiB | `native/linux/x64/musl` |
+| [qdrant-x86_64.AppImage](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64.AppImage) | 35.8 MiB | `other` |
+| [qdrant_1.20.3-1_amd64.deb](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant_1.20.3-1_amd64.deb) | 24.9 MiB | `runtime/deb/amd64` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ qdrant 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:26:35Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:15:28Z._
