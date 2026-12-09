@@ -38,22 +38,22 @@ Total: **1,005,688** lines of code across **2565** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,928 · **Forks**: 2,891 · **Open issues**: 2,218 · **Contributors**: 233
+- **Stars**: 35,947 · **Forks**: 2,900 · **Open issues**: 2,220 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 7525 · **Open PRs**: 408 · **Closed issues**: 1691 · **Open issues**: 527 · **Commits**: 7559
+- **Releases**: 122 · **Merged PRs**: 7552 · **Open PRs**: 395 · **Closed issues**: 1694 · **Open issues**: 526 · **Commits**: 7559
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 237 | 143 | 23 | 73 | 152 |
-| last60d | 2026-10-09 | 4 | 437 | 196 | 50 | 94 | 337 |
-| 90d | 2026-09-09 | 5 | 703 | 248 | 86 | 122 | 597 |
-| last180d | 2026-06-11 | 8 | 1398 | 330 | 187 | 182 | 1290 |
-| 360d | 2025-12-13 | 14 | 2555 | 374 | 326 | 211 | 2417 |
-| last720d | 2024-12-18 | 33 | 4013 | 402 | 559 | 302 | 3906 |
+| 30d | 2026-11-09 | 3 | 252 | 131 | 17 | 65 | 152 |
+| last60d | 2026-10-10 | 4 | 455 | 183 | 51 | 95 | 337 |
+| 90d | 2026-09-10 | 5 | 724 | 234 | 87 | 119 | 597 |
+| last180d | 2026-06-12 | 8 | 1417 | 312 | 187 | 182 | 1290 |
+| 360d | 2025-12-14 | 14 | 2582 | 361 | 329 | 210 | 2417 |
+| last720d | 2024-12-19 | 33 | 4038 | 389 | 562 | 301 | 3906 |
 
 ## Release assets
 
@@ -68,14 +68,6 @@ Total: **1,005,688** lines of code across **2565** files in the top 5 languages.
 | [qdrant-x86_64.AppImage](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64.AppImage) | 35.8 MiB | `other` |
 | [qdrant_1.20.3-1_amd64.deb](https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant_1.20.3-1_amd64.deb) | 24.9 MiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/qdrant). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.18.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for qdrant lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `qdrant` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +77,4 @@ Install metadata for qdrant lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:27:01Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:26:55Z._
