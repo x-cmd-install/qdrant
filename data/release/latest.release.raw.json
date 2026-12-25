@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 30626354,
       "digest": "sha256:42fa18e85665494fa2df53581f7ef109a3a80b09ff3442e635ca7968cf1ee7b7",
-      "download_count": 365,
+      "download_count": 477,
       "created_at": "2026-12-21T18:07:39Z",
       "updated_at": "2026-12-21T18:07:42Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 33154785,
       "digest": "sha256:dbd156b5242d99c132e29bf51d23fa54e2aa6dc6cb8efdb3d203703a201a1556",
-      "download_count": 137,
+      "download_count": 197,
       "created_at": "2026-12-21T17:56:19Z",
       "updated_at": "2026-12-21T17:56:23Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-aarch64-unknown-linux-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 34057266,
       "digest": "sha256:d76176e76870bcaac26305c618dcd5fa8949e88f0961c518127f75337be8dd46",
-      "download_count": 57,
+      "download_count": 76,
       "created_at": "2026-12-21T18:00:26Z",
       "updated_at": "2026-12-21T18:00:28Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 32905601,
       "digest": "sha256:204f52da70a6dc6b2efb8e28566a622c5cc5dad8b869578543d6c03c3677446a",
-      "download_count": 1130,
+      "download_count": 1602,
       "created_at": "2026-12-21T18:07:48Z",
       "updated_at": "2026-12-21T18:07:50Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 36010553,
       "digest": "sha256:77c84ab3fea38257456df2da6a3d5e0579d4d710310df3fbd2137ff671ec7438",
-      "download_count": 697,
+      "download_count": 985,
       "created_at": "2026-12-21T17:50:20Z",
       "updated_at": "2026-12-21T17:50:22Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 36129447,
       "digest": "sha256:3d31e85e54cf6e461680dafdbe7d45ac6e16635ba6e7fa721e1b65c707d03e69",
-      "download_count": 1338,
+      "download_count": 1853,
       "created_at": "2026-12-21T17:56:23Z",
       "updated_at": "2026-12-21T17:56:25Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-unknown-linux-musl.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 37968376,
       "digest": "sha256:e5ffa61c6b259625a37e7662df1adf1f0cc5d8837f27bb81b35952bf976a914f",
-      "download_count": 28,
+      "download_count": 44,
       "created_at": "2026-12-21T17:52:22Z",
       "updated_at": "2026-12-21T17:52:26Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64.AppImage"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 26501484,
       "digest": "sha256:ec6854e9544c1be5aa618d4f7ef63435015ee55f78bcee3e7eb006928d765051",
-      "download_count": 108,
+      "download_count": 170,
       "created_at": "2026-12-21T18:10:38Z",
       "updated_at": "2026-12-21T18:10:40Z",
       "browser_download_url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant_1.21.0-1_amd64.deb"
