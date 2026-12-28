@@ -38,22 +38,22 @@ x install qdrant
 
 ## 流行度
 
-- **Star**: 36,193 · **Fork**: 2,975 · **开放 issue**: 2,269 · **贡献者**: 247
+- **Star**: 36,205 · **Fork**: 2,978 · **开放 issue**: 2,274 · **贡献者**: 247
 
 ## 累计统计
 
-- **发布数**: 124 · **已合并 PR**: 7787 · **开放 PR**: 417 · **已关闭 issue**: 1711 · **开放 issue**: 558 · **提交数**: 7833
+- **发布数**: 124 · **已合并 PR**: 7787 · **开放 PR**: 423 · **已关闭 issue**: 1711 · **开放 issue**: 563 · **提交数**: 7833
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 317 | 126 | 15 | 61 | 304 |
-| last60d | 2026-10-28 | 5 | 556 | 169 | 49 | 115 | 531 |
-| 90d | 2026-09-28 | 7 | 819 | 237 | 86 | 141 | 778 |
-| last180d | 2026-06-30 | 10 | 1528 | 330 | 185 | 205 | 1453 |
-| 360d | 2026-01-01 | 15 | 2743 | 383 | 344 | 242 | 2649 |
-| last720d | 2025-01-06 | 35 | 4228 | 411 | 573 | 330 | 4180 |
+| 30d | 2026-11-28 | 3 | 316 | 132 | 15 | 66 | 232 |
+| last60d | 2026-10-29 | 5 | 553 | 176 | 49 | 120 | 497 |
+| 90d | 2026-09-29 | 7 | 807 | 242 | 80 | 142 | 716 |
+| last180d | 2026-07-01 | 10 | 1521 | 336 | 185 | 210 | 1398 |
+| 360d | 2026-01-02 | 15 | 2742 | 389 | 343 | 247 | 2627 |
+| last720d | 2025-01-07 | 35 | 4223 | 417 | 571 | 334 | 4180 |
 
 ## Release 资产
 
@@ -68,6 +68,14 @@ x install qdrant
 | [qdrant-x86_64.AppImage](https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64.AppImage) | 36.2 MiB | `other` |
 | [qdrant_1.21.0-1_amd64.deb](https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant_1.21.0-1_amd64.deb) | 25.3 MiB | `runtime/deb/amd64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/qdrant) 上共有 **16** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `1.18.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 qdrant 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `qdrant` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +85,4 @@ qdrant 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:33:03Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:06:25Z._
