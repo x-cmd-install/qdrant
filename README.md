@@ -38,22 +38,22 @@ Total: **1,068,562** lines of code across **2733** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 36,246 · **Forks**: 2,998 · **Open issues**: 2,281 · **Contributors**: 247
+- **Stars**: 36,256 · **Forks**: 3,004 · **Open issues**: 2,283 · **Contributors**: 246
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 7793 · **Open PRs**: 443 · **Closed issues**: 1711 · **Open issues**: 570 · **Commits**: 7833
+- **Releases**: 124 · **Merged PRs**: 7792 · **Open PRs**: 454 · **Closed issues**: 1711 · **Open issues**: 572 · **Commits**: 7833
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 287 | 149 | 14 | 70 | 232 |
-| last60d | 2026-11-01 | 5 | 552 | 197 | 47 | 126 | 497 |
-| 90d | 2026-10-02 | 7 | 777 | 255 | 78 | 145 | 716 |
-| last180d | 2026-07-04 | 10 | 1505 | 356 | 182 | 216 | 1398 |
-| 360d | 2026-01-05 | 15 | 2736 | 410 | 342 | 254 | 2627 |
-| last720d | 2025-01-10 | 34 | 4216 | 438 | 570 | 338 | 4075 |
+| 30d | 2026-12-02 | 2 | 273 | 148 | 10 | 61 | 232 |
+| last60d | 2026-11-02 | 5 | 548 | 208 | 45 | 128 | 497 |
+| 90d | 2026-10-03 | 7 | 772 | 263 | 78 | 147 | 716 |
+| last180d | 2026-07-05 | 10 | 1504 | 366 | 182 | 218 | 1398 |
+| 360d | 2026-01-06 | 15 | 2731 | 420 | 340 | 256 | 2627 |
+| last720d | 2025-01-11 | 34 | 4215 | 449 | 569 | 340 | 4075 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for qdrant lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:07:00Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:06Z._
